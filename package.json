@@ -1,0 +1,14 @@
+{
+  "name": "lucid-lite",
+  "version": "0.1.0",
+  "description": "Make any model smarter — a tiny OpenAI-compatible proxy that adds self-consistency + verification. Local or API, your key, zero deps.",
+  "type": "module",
+  "bin": { "lucid-lite": "lite.mjs" },
+  "main": "lite.mjs",
+  "engines": { "node": ">=18" },
+  "files": ["lite.mjs", "benchmark.mjs", "README.md", "LICENSE"],
+  "keywords": ["llm","openai","proxy","ollama","self-consistency","verification","local-llm","ai","inference"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/axetechnologies/lucid-lite.git" },
+  "homepage": "https://github.com/axetechnologies/lucid-lite"
+}
